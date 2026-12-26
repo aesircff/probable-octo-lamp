@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "ppt-master": {
+      "source": {
+        "source": "github",
+        "repo": "hugohe3/ppt-master"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "ppt-master@ppt-master": true
+  }
+}
